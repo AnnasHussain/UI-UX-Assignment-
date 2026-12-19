@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NutriSense AI</string>
+    <string name="tagline">Better Choices, Healthier Living.</string>
+    <string name="nav_header_subtitle">Your Intelligent Nutrition Companion</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_recommendations">Meal Recommendations</string>
+    <string name="menu_journal">Food Journal</string>
+    <string name="menu_assistant">AI Nutrition Assistant</string>
+    <string name="menu_weekly">Weekly Overview</string>
+    <string name="menu_settings">Profile &amp; Settings</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+</resources>

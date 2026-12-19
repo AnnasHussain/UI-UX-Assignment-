@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.UIAnnas" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/secondary_green</item>
+        <item name="colorSecondary">@color/primary_green</item>
+        <item name="colorTertiary">@color/accent_orange</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="android:textColorPrimary">@color/cream_background</item>
+    </style>
+</resources>
